@@ -1,0 +1,1 @@
+printjsononeline(db.sales_work.insertOne({orderId:"2025204033", saleDate:new Date(), items:[{name:"MacBookAir_101", tags:["lab","custom"], price:10.0, quantity:1}], storeLocation:"Training", customer:{email:"robbinmartin@yahoo.com", age:25, satisfaction:4}, couponUsed:false, purchaseMethod:"Online"}))
